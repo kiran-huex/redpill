@@ -24,7 +24,7 @@ jobs:
             --evidence-out redpill-evidence.json
       - name: Upload assurance artifacts
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: redpill-assurance
           path: |
